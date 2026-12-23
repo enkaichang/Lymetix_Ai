@@ -1,21 +1,17 @@
 {
     "prediction": "觀望",
     "prediction_class": 1,
-    "confidence": 0.944526731967926,
+    "confidence": 0.9426426291465759,
     "probabilities": {
-        "跌": 0.018302442505955696,
-        "觀望": 0.944526731967926,
-        "漲": 0.03717087581753731
+        "跌": 0.018885094672441483,
+        "觀望": 0.9426426291465759,
+        "漲": 0.03847223147749901
     },
-    "latest_close": NaN,
-    "prediction_date": "2026-12-22",
-    "data_date": "2026-12-22",
+    "latest_close": 2065.0,
+    "prediction_date": "2026-12-23",
+    "data_date": "2026-12-23",
     "high_confidence": true,
     "historical_prices": [
-        {
-            "date": "2026-12-02",
-            "price": 2302.372802734375
-        },
         {
             "date": "2026-12-03",
             "price": 2307.356201171875
@@ -70,13 +66,17 @@
         },
         {
             "date": "2026-12-22",
-            "price": NaN
+            "price": 2145.0
+        },
+        {
+            "date": "2026-12-23",
+            "price": 2065.0
         }
     ],
     "tomorrow_prediction": {
-        "price": NaN,
-        "upper_limit": NaN,
-        "lower_limit": NaN,
-        "date": "2026-12-23"
+        "price": 2065.0809890031815,
+        "upper_limit": 2096.0559594631195,
+        "lower_limit": 2034.1060185432434,
+        "date": "2026-12-24"
     }
 }
